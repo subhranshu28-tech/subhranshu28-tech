@@ -25,6 +25,26 @@
 
 ---
 
+
+## Skills
+
+| Skill | Proficiency |
+| :--- | :--- |
+| Python | Advanced |
+| Java | Advanced |
+| JavaScript / Node.js | Advanced |
+| React | Advanced |
+| Django / APIs | Advanced |
+| SQLite / Data | Advanced |
+| Flutter / PWA | Proficient |
+| Testing / Docs | Advanced |
+| Linux / CLI | Proficient |
+| Rust | Advanced |
+| Frameworks / Libraries | Advanced |
+
+I build runnable, real-world projects with clean code, tests, and practical design.
+
+
 ## Tech stack
 
 <div align="center">
