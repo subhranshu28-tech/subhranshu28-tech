@@ -8,6 +8,7 @@
 
 <br/>
 
+<a href="https://subhranshu28-tech.github.io"><img src="https://img.shields.io/badge/Portfolio-subhranshu28--tech.github.io-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
 <a href="https://github.com/subhranshu28-tech"><img src="https://img.shields.io/badge/GitHub-subhranshu28--tech-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
 <img src="https://img.shields.io/github/followers/subhranshu28-tech?style=for-the-badge&color=22c55e&labelColor=0f172a" alt="Followers"/>
 
@@ -22,6 +23,7 @@ full-stack web apps, data and AI tooling, mobile clients, and systems
 utilities, with an emphasis on clean structure, tests, and documentation.
 
 - 🔭 Currently building **[Campus-Mind-AI](https://github.com/subhranshu28-tech/Campus-Mind-AI)** — a multi-tenant campus operations platform
+- 🌐 Portfolio: **[subhranshu28-tech.github.io](https://subhranshu28-tech.github.io)**
 - ⚙️ Comfortable across **TypeScript/Node, Python/Django, Flutter, and SQLite/Postgres**
 - 🧪 I care about tests, reproducible setups, and READMEs that actually explain the project
 - 🤝 Open to collaboration on developer tools, data products, and practical AI apps
