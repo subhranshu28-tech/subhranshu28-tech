@@ -1,5 +1,11 @@
 <div align="center">
 
+<a href="https://github.com/subhranshu28-tech">
+  <img src="https://raw.githubusercontent.com/subhranshu28-tech/subhranshu28-tech/main/assets/avatar.png" width="140" height="140" alt="Subhranshu profile picture"/>
+</a>
+
+<br/>
+
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1d4ed8,100:22d3ee&height=220&section=header&text=Subhranshu&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20%7C%20AI%2FData%20%7C%20Mobile%20%7C%20Systems&descAlignY=58&descSize=18" width="100%" alt="Subhranshu profile header"/>
 
 <a href="https://git.io/typing-svg">
